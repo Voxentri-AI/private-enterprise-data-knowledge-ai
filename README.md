@@ -6,7 +6,7 @@ Ask your company's data and documents a question in plain words.
 
 <img src="demo.gif" width="480" alt="Demo: someone asks which products are running low and gets a chart and a table. A request for salaries is blocked">
 
-[Watch the same video with sound](demo.mp4)
+[Download this video with sound (MP4, about 2 MB)](demo.mp4?raw=true)
 
 ## The problem
 
